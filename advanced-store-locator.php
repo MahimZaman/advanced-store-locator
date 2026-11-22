@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Advanced Store Locator
- * Plugin URI:        https://mahimzaman.com
+ * Plugin URI:        https://condixia.com
  * Description:       Store locator plugin with admin, public, API, AJAX, shortcode, and page template features.
  * Version:           1.0.0
  * Author:            Mahim Zaman
